@@ -1,0 +1,2074 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="810308004"
+    android:versionName="157.0.8103.80"
+    android:isolatedSplits="true"
+    android:compileSdkVersion="37"
+    android:compileSdkVersionCodename="DEV"
+    android:requiredSplitTypes="chrome__module,on_demand__module"
+    android:splitTypes=""
+    package="com.android.chrome"
+    platformBuildVersionCode="37"
+    platformBuildVersionName="DEV"
+    xmlns:ns48f74f12="http://schemas.android.com/apk/distribution">
+
+    <uses-sdk
+        android:minSdkVersion="32"
+        android:targetSdkVersion="36"/>
+    <uses-feature android:glEsVersion="0x30000"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission-sdk-23 android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission-sdk-23 android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+
+    <uses-permission-sdk-23
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30"/>
+    <uses-permission-sdk-23 android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission-sdk-23 android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+    <uses-permission-sdk-23 android:name="android.permission.BLUETOOTH"/>
+
+    <uses-permission-sdk-23
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="0x10000"/>
+
+    <uses-permission-sdk-23
+        android:name="android.permission.READ_CONTACTS"
+        android:maxSdkVersion="36"/>
+    <uses-permission-sdk-23 android:name="android.permission.REORDER_TASKS"/>
+    <uses-permission-sdk-23 android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.CAPTURE_KEYBOARD"/>
+    <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SHORT_SERVICE"/>
+    <uses-permission android:name="android.permission.RUN_USER_INITIATED_JOBS"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.REPOSITION_SELF_WINDOWS"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission-sdk-23 android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission-sdk-23 android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS"/>
+    <uses-permission android:name="android.permission.CREDENTIAL_MANAGER_SET_ALLOWED_PROVIDERS"/>
+    <uses-permission android:name="android.permission.CREDENTIAL_MANAGER_SET_ORIGIN"/>
+    <uses-permission android:name="android.permission.QUERY_ADVANCED_PROTECTION_MODE"/>
+    <uses-permission android:name="android.permission.ACCESS_HID"/>
+    <uses-permission android:name="android.permission.USE_LOOPBACK_INTERFACE"/>
+
+    <uses-feature
+        android:name="android.software.vr.mode"
+        android:required="false"/>
+
+    <uses-feature
+        android:name="android.hardware.vr.high_performance"
+        android:required="false"/>
+
+    <uses-feature
+        android:name="android.hardware.screen.landscape"
+        android:required="false"/>
+
+    <uses-feature
+        android:name="android.hardware.vr.headtracking"
+        android:required="false"
+        android:version="1"/>
+
+    <uses-feature
+        android:name="android.hardware.sensor.gyroscope"
+        android:required="false"/>
+
+    <uses-feature
+        android:name="android.hardware.sensor.accelerometer"
+        android:required="false"/>
+    <uses-permission-sdk-23 android:name="android.permission.SCENE_UNDERSTANDING_FINE"/>
+    <uses-permission-sdk-23 android:name="android.permission.HAND_TRACKING"/>
+
+    <permission
+        android:name="com.android.chrome.permission.CHILD_SERVICE"
+        android:protectionLevel="signature"/>
+
+    <permission
+        android:name="com.android.chrome.permission.READ_WRITE_BOOKMARK_FOLDERS"
+        android:protectionLevel="signatureOrSystem"/>
+
+    <permission
+        android:name="com.android.chrome.TOS_ACKED"
+        android:protectionLevel="signatureOrSystem"/>
+
+    <permission
+        android:name="com.android.chrome.permission.C2D_MESSAGE"
+        android:protectionLevel="signature"/>
+
+    <permission
+        android:label="Debug web pages"
+        android:name="com.android.chrome.permission.DEBUG"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.android.chrome.permission.C2D_MESSAGE"/>
+    <uses-permission android:name="com.android.chrome.permission.READ_WRITE_BOOKMARK_FOLDERS"/>
+    <uses-permission android:name="com.android.chrome.TOS_ACKED"/>
+    <uses-permission android:name="com.chrome.permission.DEVICE_EXTRAS"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <uses-permission android:name="com.google.android.apps.now.CURRENT_ACCOUNT_ACCESS"/>
+    <uses-permission android:name="android.permission.USE_PINNED_WINDOWING_LAYER"/>
+    <uses-permission android:name="com.google.android.finsky.permission.DSE"/>
+    <uses-permission android:name="com.google.android.googlequicksearchbox.permission.LENS_SERVICE"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="com.sec.enterprise.knox.MDM_CONTENT_PROVIDER"/>
+
+    <permission
+        android:name="com.android.chrome.permission.SHOW_COMPLIANCE_SCREEN"
+        android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="com.google.android.apps.aicore.service.BIND_SERVICE"/>
+
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false"/>
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false"/>
+
+    <uses-feature
+        android:name="android.hardware.camera.autofocus"
+        android:required="false"/>
+
+    <uses-feature
+        android:name="android.hardware.microphone"
+        android:required="false"/>
+
+    <uses-feature
+        android:name="android.hardware.touchscreen"
+        android:required="false"/>
+    <queries>
+        <package android:name="com.google.ar.core"/>
+        <package android:name="com.google.android.apps.docs"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+    </queries>
+
+    <application
+        android:label="@2132018167"
+        android:icon="@2131297303"
+        android:name="org.chromium.chrome.browser.base.SplitChromeApplication"
+        android:manageSpaceActivity="@2132020201"
+        android:backupAgent="org.chromium.chrome.browser.backup.ChromeBackupAgent"
+        android:allowBackup="true"
+        android:restoreAnyVersion="true"
+        android:largeHeap="false"
+        android:supportsRtl="true"
+        android:fullBackupOnly="false"
+        android:extractNativeLibs="false"
+        android:networkSecurityConfig="@2132279358"
+        android:roundIcon="@2131297304"
+        android:appComponentFactory="org.chromium.chrome.browser.base.SplitCompatAppComponentFactory"
+        android:zygotePreloadName="org.chromium.content_public.app.ZygotePreload"
+        android:memtagMode="1"
+        android:localeConfig="@2132279350"
+        android:enableOnBackInvokedCallback="true"
+        android:zygotePreloadNativeLib="libchrome.so">
+
+        <service
+            android:name="org.chromium.content.app.SandboxedProcessService0"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":sandboxed_process0"
+            android:isolatedProcess="true"
+            android:useAppZygote="true"/>
+
+        <service
+            android:name="org.chromium.content.app.SandboxedProcessService1"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":sandboxed_process1"
+            android:isolatedProcess="true"/>
+
+        <service
+            android:name="org.chromium.content.app.NativeOnlySandboxedProcessService0"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":sandboxed_process0"
+            android:isolatedProcess="true"
+            android:useAppZygote="true"
+            android:nativeService="true">
+
+            <property
+                android:name="android.app.PROPERTY_NATIVE_SERVICE_LIBRARY_NAME"
+                android:value="libchrome.so"/>
+
+            <property
+                android:name="android.app.PROPERTY_NATIVE_SERVICE_FUNCTION_NAME"
+                android:value="NativeChildProcessService_onCreate"/>
+        </service>
+
+        <service
+            android:name="org.chromium.content.app.NativeOnlySandboxedProcessService1"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":sandboxed_process1"
+            android:isolatedProcess="true"
+            android:nativeService="true">
+
+            <property
+                android:name="android.app.PROPERTY_NATIVE_SERVICE_LIBRARY_NAME"
+                android:value="libchrome.so"/>
+
+            <property
+                android:name="android.app.PROPERTY_NATIVE_SERVICE_FUNCTION_NAME"
+                android:value="NativeChildProcessService_onCreate"/>
+        </service>
+
+        <meta-data
+            android:name="org.chromium.content.browser.NUM_PRIVILEGED_SERVICES"
+            android:value="10"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService0"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process0"
+            android:isolatedProcess="false"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService1"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process1"
+            android:isolatedProcess="false"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService2"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process2"
+            android:isolatedProcess="false"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService3"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process3"
+            android:isolatedProcess="false"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService4"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process4"
+            android:isolatedProcess="false"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService5"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process5"
+            android:isolatedProcess="false"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService6"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process6"
+            android:isolatedProcess="false"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService7"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process7"
+            android:isolatedProcess="false"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService8"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process8"
+            android:isolatedProcess="false"/>
+
+        <service
+            android:name="org.chromium.content.app.PrivilegedProcessService9"
+            android:permission="com.android.chrome.permission.CHILD_SERVICE"
+            android:exported="false"
+            android:process=":privileged_process9"
+            android:isolatedProcess="false"/>
+
+        <meta-data
+            android:name="android.allow_multiple_resumed_activities"
+            android:value="true"/>
+
+        <meta-data
+            android:name="com.samsung.android.sdk.multiwindow.enable"
+            android:value="true"/>
+
+        <meta-data
+            android:name="com.samsung.android.sdk.multiwindow.penwindow.enable"
+            android:value="true"/>
+
+        <meta-data
+            android:name="com.google.android.backup.api_key"
+            android:value="AEdPqrEAAAAIf0B-GSVFi13Dd76NesRCxr7L1J1lxSqIc46ApA"/>
+
+        <meta-data
+            android:name="android.content.APP_RESTRICTIONS"
+            android:resource="@2132279304"/>
+
+        <meta-data
+            android:name="com.google.ar.core"
+            android:value="optional"/>
+
+        <meta-data
+            android:name="com.google.ar.core.load_32bit_so_from_split_module"
+            android:value="optional"/>
+
+        <meta-data
+            android:name="com.google.ar.core.session_settings"
+            android:value="allow_front_facing_motion_tracking_6dof,"/>
+
+        <uses-native-library
+            android:name="libopenxr.google.so"
+            android:required="false"/>
+
+        <meta-data
+            android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
+            android:value="org.chromium.components.media_router.caf.CastOptionsProvider"/>
+
+        <provider
+            android:name="org.chromium.chrome.browser.util.ChromeFileProvider"
+            android:exported="false"
+            android:authorities="com.android.chrome.FileProvider"
+            android:grantUriPermissions="true">
+
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@2132279335"/>
+        </provider>
+
+        <provider
+            android:name="org.chromium.chrome.browser.download.DownloadFileProvider"
+            android:exported="false"
+            android:authorities="com.android.chrome.DownloadFileProvider"
+            android:grantUriPermissions="true">
+
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@2132279335"/>
+        </provider>
+
+        <provider
+            android:name="org.chromium.ui.dragdrop.DropDataContentProvider"
+            android:exported="false"
+            android:authorities="com.android.chrome.DropDataProvider"
+            android:grantUriPermissions="true"/>
+
+        <provider
+            android:name="org.chromium.ui.base.ClipboardTextDataProvider"
+            android:exported="false"
+            android:authorities="com.android.chrome.ClipboardTextDataProvider"
+            android:grantUriPermissions="true"/>
+
+        <provider
+            android:name="org.chromium.chrome.browser.pdf.PdfContentProvider"
+            android:exported="false"
+            android:authorities="com.android.chrome.PdfContentProvider"
+            android:grantUriPermissions="true"/>
+
+        <provider
+            android:name="org.chromium.chrome.browser.provider.ChromeBrowserProvider"
+            android:exported="true"
+            android:authorities="com.android.chrome.ChromeBrowserProvider;com.android.chrome.browser;com.android.chrome">
+
+            <path-permission
+                android:readPermission="android.permission.GLOBAL_SEARCH"
+                android:path="/bookmarks/search_suggest_query"/>
+        </provider>
+
+        <provider
+            android:name="org.chromium.chrome.browser.provider.PageContentProvider"
+            android:exported="false"
+            android:authorities="com.android.chrome.PageContentProvider"
+            android:grantUriPermissions="true"/>
+
+        <provider
+            android:name="org.chromium.chrome.browser.screenshotprovider.ScreenshotContentProvider"
+            android:exported="false"
+            android:authorities="com.android.chrome.ScreenshotContentProvider"
+            android:grantUriPermissions="true"/>
+
+        <provider
+            android:name="org.chromium.chrome.browser.autofill.AutofillThirdPartyModeContentProvider"
+            android:exported="true"
+            android:authorities="com.android.chrome.AutofillThirdPartyModeContentProvider"/>
+
+        <service
+            android:name="com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService"
+            android:enabled="false"
+            android:exported="false"
+            android:process="">
+            <intent-filter>
+                <action android:name="com.google.android.libraries.phenotype.registration.PhenotypeMetadataHolderService"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.clearcut_client"
+                android:resource="@2131951620"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.clearcut_client"
+                android:resource="@2131951621"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.search.rendering.xuikit.device"
+                android:resource="@2131951635"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.auth_account_client"
+                android:resource="@2131951617"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.auth_account_client"
+                android:resource="@2131951618"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.chromesync"
+                android:resource="@2131951619"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.droidguardclient"
+                android:resource="@2131951622"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.droidguardclient"
+                android:resource="@2131951623"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.gcm"
+                android:resource="@2131951624"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.gmscompliance"
+                android:resource="@2131951627"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.gmscompliance_client"
+                android:resource="@2131951625"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.gms.gmscompliance_client"
+                android:resource="@2131951626"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.setupservices"
+                android:resource="@2131951628"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.ulr"
+                android:resource="@2131951629"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.gms.usagereporting"
+                android:resource="@2131951630"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.social.connections"
+                android:resource="@2131951638"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.social.connections"
+                android:resource="@2131951639"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.consentverifier"
+                android:resource="@2131951631"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.consentverifier"
+                android:resource="@2131951632"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.social.peoplekit"
+                android:resource="@2131951640"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.social.peoplekit"
+                android:resource="@2131951641"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.social.populous"
+                android:resource="@2131951642"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.social.populous"
+                android:resource="@2131951643"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.performance.primes"
+                android:resource="@2131951633"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.performance.primes"
+                android:resource="@2131951634"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.heterodyne_info.binarypb:com.google.android.libraries.sharing.sharekit"
+                android:resource="@2131951636"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.sharing.sharekit"
+                android:resource="@2131951637"/>
+
+            <meta-data
+                android:name="com.google.android.gms.phenotype.registration.binarypb:com.google.android.libraries.surveys"
+                android:resource="@2131951644"/>
+        </service>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.clearcut_client"
+            android:resource="@2132279313"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.search.rendering.xuikit.device"
+            android:resource="@2132279318"/>
+
+        <activity
+            android:theme="@2132084789"
+            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+            android:exported="false"
+            android:stateNotNeeded="true"/>
+
+        <activity
+            android:name="com.google.android.play.core.missingsplits.PlayCoreMissingSplitsActivity"
+            android:enabled="false"
+            android:exported="false"
+            android:process=":playcore_missing_splits_activity"
+            android:stateNotNeeded="true"
+            android:launchMode="singleInstance"/>
+
+        <activity
+            android:theme="@16973840"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"/>
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@2131492940"/>
+
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false">
+
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+
+        <receiver
+            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+            android:permission="com.google.android.c2dm.permission.SEND"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+            android:exported="false"
+            android:directBootAware="true">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false">
+
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct"/>
+        </service>
+
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.components.background_task_scheduler.internal.BackgroundTaskBroadcastReceiver"
+            android:exported="false"/>
+
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false"/>
+
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false"/>
+
+        <meta-data
+            android:name="com.google.ar.core.min_apk_version"
+            android:value="240920000"/>
+
+        <meta-data
+            android:name="com.android.vending.splits.required"
+            android:value="true"/>
+
+        <meta-data
+            android:name="com.android.stamp.source"
+            android:value="https://play.google.com/store"/>
+
+        <meta-data
+            android:name="com.android.stamp.type"
+            android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+
+        <meta-data
+            android:name="com.android.vending.splits"
+            android:resource="@2132279391"/>
+
+        <meta-data
+            android:name="com.android.vending.derived.apk.id"
+            android:value="3"/>
+
+        <activity
+            android:theme="@2132083278"
+            android:name="org.chromium.chrome.browser.document.ChromeLauncherActivity"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:relinquishTaskIdentity="true"/>
+
+        <activity-alias
+            android:name="org.chromium.chrome.browser.document.PdfLauncherActivityAlias"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="org.chromium.chrome.browser.document.ChromeLauncherActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="application/pdf"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name="com.google.android.apps.chrome.IntentDispatcher"
+            android:exported="true"
+            android:targetActivity="org.chromium.chrome.browser.document.ChromeLauncherActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.NOTIFICATION_PREFERENCES"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.glic.EXTERNAL_TRIGGERING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="googlechrome"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:scheme="about"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="googlechrome"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:scheme="about"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:mimeType="text/html"/>
+                <data android:mimeType="text/plain"/>
+                <data android:mimeType="application/xhtml+xml"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="text/html"/>
+                <data android:mimeType="text/plain"/>
+                <data android:mimeType="application/xhtml+xml"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="multipart/related"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="multipart/related"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="message/rfc822"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="file"/>
+                <data android:host="*"/>
+                <data android:pathPattern="/.*.mhtml"/>
+                <data android:pathPattern="/.*.mht"/>
+                <data android:pathPattern="/.*..*.mhtml"/>
+                <data android:pathPattern="/.*..*.mht"/>
+                <data android:pathPattern="/.*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*..*..*.mht"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="file"/>
+                <data android:host="*"/>
+                <data android:pathPattern="/.*.mhtml"/>
+                <data android:pathPattern="/.*.mht"/>
+                <data android:pathPattern="/.*..*.mhtml"/>
+                <data android:pathPattern="/.*..*.mht"/>
+                <data android:pathPattern="/.*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*..*.mht"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*..*..*.mhtml"/>
+                <data android:pathPattern="/.*..*..*..*..*..*..*..*..*..*.mht"/>
+                <data android:mimeType="*/*"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.speech.action.VOICE_SEARCH_RESULTS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.nfc.action.NDEF_DISCOVERED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.sec.android.airview.HOVER"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="android.app.searchable"
+                android:resource="@2132279373"/>
+        </activity-alias>
+
+        <activity
+            android:theme="@2132084474"
+            android:name="org.chromium.chrome.browser.media.MediaLauncherActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/jxl"/>
+                <data android:mimeType="image/avif"/>
+                <data android:mimeType="image/webp"/>
+                <data android:mimeType="image/apng"/>
+                <data android:mimeType="image/svg+xml"/>
+                <data android:mimeType="image/jpeg"/>
+                <data android:mimeType="image/png"/>
+                <data android:mimeType="image/gif"/>
+                <data android:mimeType="image/x-icon"/>
+                <data android:mimeType="image/bmp"/>
+                <data android:mimeType="image/x-xbitmap"/>
+                <data android:mimeType="image/vnd.microsoft.icon"/>
+                <data android:mimeType="image/pjpeg"/>
+                <data android:mimeType="image/jpg"/>
+                <data android:mimeType="image/x-png"/>
+                <data android:mimeType="video/webm"/>
+                <data android:mimeType="video/ogg"/>
+                <data android:mimeType="video/mp4"/>
+                <data android:mimeType="video/matroska"/>
+                <data android:mimeType="video/x-matroska"/>
+                <data android:mimeType="video/x-m4v"/>
+                <data android:mimeType="video/3gpp"/>
+                <data android:scheme="file"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+        </activity>
+
+        <activity-alias
+            android:name="org.chromium.chrome.browser.media.AudioLauncherActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="org.chromium.chrome.browser.media.MediaLauncherActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="audio/wav"/>
+                <data android:mimeType="audio/x-wav"/>
+                <data android:mimeType="audio/webm"/>
+                <data android:mimeType="audio/ogg"/>
+                <data android:mimeType="audio/flac"/>
+                <data android:mimeType="audio/mpeg"/>
+                <data android:mimeType="audio/mp3"/>
+                <data android:mimeType="audio/x-mp3"/>
+                <data android:mimeType="audio/mp4"/>
+                <data android:mimeType="audio/matroska"/>
+                <data android:mimeType="audio/x-matroska"/>
+                <data android:mimeType="application/ogg"/>
+                <data android:mimeType="audio/aac"/>
+                <data android:mimeType="audio/x-m4a"/>
+                <data android:scheme="file"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+        </activity-alias>
+
+        <activity
+            android:theme="@2132084478"
+            android:name="org.chromium.chrome.browser.media.DocumentPictureInPictureActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:configChanges="screenLayout|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:noHistory="true"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true"/>
+
+        <activity
+            android:theme="@2132084478"
+            android:name="org.chromium.chrome.browser.media.PictureInPictureActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:configChanges="screenLayout|orientation|screenSize|smallestScreenSize"
+            android:noHistory="true"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true"/>
+
+        <activity
+            android:theme="@2132084474"
+            android:name="org.chromium.chrome.browser.LauncherShortcutActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance">
+
+            <property
+                android:name="android.window.PROPERTY_SUPPORTS_MULTI_INSTANCE_SYSTEM_UI"
+                android:value="true"/>
+        </activity>
+
+        <activity
+            android:theme="@2132083278"
+            android:name="org.chromium.chrome.browser.dragdrop.DragAndDropLauncherActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:launchMode="4"
+            android:windowNoDisplay="true">
+
+            <property
+                android:name="android.window.PROPERTY_SUPPORTS_MULTI_INSTANCE_SYSTEM_UI"
+                android:value="true"/>
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.dragdrop.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:theme="@2132084474"
+            android:name="org.chromium.chrome.browser.incognito.IncognitoTabLauncher"
+            android:enabled="false"
+            android:exported="true"
+            android:taskAffinity=""
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.incognito.OPEN_PRIVATE_TAB"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:theme="@2132084474"
+            android:name="org.chromium.chrome.browser.AutofillOptionsLauncher"
+            android:exported="true"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="android.intent.action.APPLICATION_PREFERENCES"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.APP_BROWSER"/>
+                <category android:name="android.intent.category.PREFERENCE"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:theme="@2132084475"
+            android:name="org.chromium.chrome.browser.app.reengagement.ReengagementActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.safe_browsing.PasswordProtectionBroadcastReceiver"
+            android:permission="com.google.android.gms.permission.INTERNAL_BROADCAST"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.chrome.safe_browsing.LOGIN"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.upgrade.PackageReplacedBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.notifications.channels.LocaleChangedBroadcastReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.actor.ActorBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.actor.ACTION_PAUSE"/>
+                <action android:name="org.chromium.chrome.browser.actor.ACTION_RESUME"/>
+                <action android:name="org.chromium.chrome.browser.actor.ACTION_CANCEL"/>
+            </intent-filter>
+        </receiver>
+
+        <activity
+            android:theme="@2132084478"
+            android:name="org.chromium.chrome.browser.customtabs.CustomTabActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="false"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.dummy.action"/>
+                <category android:name="com.google.intent.category.DAYDREAM"/>
+                <category android:name="com.google.intent.category.CARDBOARD"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.samsung.android.support.REMOTE_ACTION"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="com.samsung.android.support.REMOTE_ACTION"
+                android:resource="@2132279367"/>
+        </activity>
+
+        <activity
+            android:theme="@2132084479"
+            android:name="org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="false"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.dummy.action"/>
+                <category android:name="com.google.intent.category.DAYDREAM"/>
+                <category android:name="com.google.intent.category.CARDBOARD"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.samsung.android.support.REMOTE_ACTION"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="com.samsung.android.support.REMOTE_ACTION"
+                android:resource="@2132279367"/>
+        </activity>
+
+        <activity
+            android:theme="@2132084491"
+            android:name="org.chromium.chrome.browser.ChromeTabbedActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="false"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true">
+
+            <meta-data
+                android:name="android.activity.launch_mode"
+                android:value="singleInstancePerTask"/>
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.dummy.action"/>
+                <category android:name="com.google.intent.category.DAYDREAM"/>
+                <category android:name="com.google.intent.category.CARDBOARD"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.samsung.android.support.REMOTE_ACTION"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="com.samsung.android.support.REMOTE_ACTION"
+                android:resource="@2132279367"/>
+
+            <property
+                android:name="android.window.PROPERTY_SUPPORTS_MULTI_INSTANCE_SYSTEM_UI"
+                android:value="true"/>
+        </activity>
+
+        <activity-alias
+            android:name="com.google.android.apps.chrome.Main"
+            android:exported="true"
+            android:targetActivity="org.chromium.chrome.browser.ChromeTabbedActivity">
+
+            <property
+                android:name="android.window.PROPERTY_SUPPORTS_MULTI_INSTANCE_SYSTEM_UI"
+                android:value="true"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.APP_BROWSER"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@2132279348"/>
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.dummy.action"/>
+                <category android:name="com.google.intent.category.DAYDREAM"/>
+                <category android:name="com.google.intent.category.CARDBOARD"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.samsung.android.support.REMOTE_ACTION"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="com.samsung.android.support.REMOTE_ACTION"
+                android:resource="@2132279367"/>
+        </activity-alias>
+
+        <activity
+            android:theme="@2132084491"
+            android:name="org.chromium.chrome.browser.ChromeTabbedActivity2"
+            android:exported="false"
+            android:taskAffinity="com.android.chrome.ChromeTabbedActivity2"
+            android:launchMode="singleTask"
+            android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="false"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.dummy.action"/>
+                <category android:name="com.google.intent.category.DAYDREAM"/>
+                <category android:name="com.google.intent.category.CARDBOARD"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.samsung.android.support.REMOTE_ACTION"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="com.samsung.android.support.REMOTE_ACTION"
+                android:resource="@2132279367"/>
+        </activity>
+
+        <activity
+            android:theme="@2132084684"
+            android:name="org.chromium.chrome.browser.sync.ui.SyncTrustedVaultProxyActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+
+        <activity
+            android:theme="@2132084478"
+            android:name="org.chromium.chrome.browser.sync.ui.PassphraseActivity"
+            android:autoRemoveFromRecents="true"/>
+
+        <activity
+            android:theme="@2132084469"
+            android:label="@2132019616"
+            android:name="org.chromium.chrome.browser.firstrun.LightweightFirstRunActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="stateHidden|adjustPan"
+            android:autoRemoveFromRecents="true"
+            android:resizeableActivity="true"/>
+
+        <activity
+            android:theme="@2132084480"
+            android:label="@2132019616"
+            android:name="org.chromium.chrome.browser.firstrun.FirstRunActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="stateHidden|adjustPan"
+            android:autoRemoveFromRecents="true"
+            android:resizeableActivity="true"/>
+
+        <activity
+            android:theme="@2132084463"
+            android:label="@2132022671"
+            android:name="com.google.cardboard.sdk.QrCodeCaptureActivity"
+            android:exported="false"/>
+
+        <activity
+            android:theme="@2132084490"
+            android:name="org.chromium.chrome.browser.signin.SigninAndHistorySyncActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"
+            android:windowSoftInputMode="adjustResize|adjustPan|adjustNothing"/>
+
+        <activity
+            android:theme="@2132084484"
+            android:name="org.chromium.chrome.browser.device_lock.DeviceLockActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"/>
+
+        <activity
+            android:theme="@2132084488"
+            android:label="@2132021980"
+            android:name="org.chromium.chrome.browser.settings.SettingsActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"/>
+
+        <activity
+            android:theme="@2132084489"
+            android:label="@2132022373"
+            android:name="org.chromium.chrome.browser.site_settings.ManageSpaceActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|orientation|screenSize|smallestScreenSize"/>
+
+        <activity
+            android:theme="@2132084479"
+            android:name="org.chromium.chrome.browser.chrome_item_picker.ChromeItemPickerActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"/>
+
+        <activity
+            android:theme="@2132084480"
+            android:name="org.chromium.chrome.browser.app.bookmarks.BookmarkActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"
+            android:windowSoftInputMode="stateUnchanged|stateHidden|stateAlwaysHidden|adjustResize"/>
+
+        <activity
+            android:theme="@2132084484"
+            android:label="@2132019342"
+            android:name="org.chromium.chrome.browser.app.bookmarks.BookmarkEditActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <activity
+            android:theme="@2132084484"
+            android:label="@2132018627"
+            android:name="org.chromium.chrome.browser.app.bookmarks.BookmarkFolderPickerActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"
+            android:windowSoftInputMode="stateUnchanged|stateHidden|stateAlwaysHidden"/>
+
+        <activity
+            android:theme="@2132084480"
+            android:name="org.chromium.chrome.browser.app.download.home.DownloadActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"
+            android:windowSoftInputMode="stateUnchanged|stateHidden|stateAlwaysHidden|adjustResize"/>
+
+        <activity-alias
+            android:name="org.chromium.chrome.browser.download.DownloadActivity"
+            android:exported="false"
+            android:targetActivity="org.chromium.chrome.browser.app.download.home.DownloadActivity"/>
+
+        <activity
+            android:theme="@2132084480"
+            android:name="org.chromium.chrome.browser.history.HistoryActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"
+            android:windowSoftInputMode="stateUnchanged|stateHidden|stateAlwaysHidden|adjustResize"/>
+
+        <activity
+            android:theme="@2132084474"
+            android:name="org.chromium.chrome.browser.webapps.WebappLauncherActivity"
+            android:exported="true"
+            android:taskAffinity=""
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="com.google.android.apps.chrome.webapps.WebappManager.ACTION_START_WEBAPP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="org.webapk.ACTION_START_WEBAPK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity-alias
+            android:name="com.google.android.apps.chrome.webapps.WebappManager"
+            android:targetActivity="org.chromium.chrome.browser.webapps.WebappLauncherActivity"/>
+
+        <activity-alias
+            android:name="org.chromium.chrome.browser.webapps.SecureWebAppLauncher"
+            android:exported="false"
+            android:targetActivity="org.chromium.chrome.browser.webapps.WebappLauncherActivity">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.webapps.WebappManager.ACTION_START_SECURE_WEBAPP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+
+        <activity
+            android:theme="@2132084492"
+            android:label="@2132022844"
+            android:name="org.chromium.chrome.browser.webapps.WebappActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="false"
+            android:persistableMode="1"
+            android:documentLaunchMode="intoExisting"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.dummy.action"/>
+                <category android:name="com.google.intent.category.DAYDREAM"/>
+                <category android:name="com.google.intent.category.CARDBOARD"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.samsung.android.support.REMOTE_ACTION"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="com.samsung.android.support.REMOTE_ACTION"
+                android:resource="@2132279367"/>
+        </activity>
+
+        <activity-alias
+            android:label="@2132022844"
+            android:name="com.google.android.apps.chrome.webapps.WebappActivity"
+            android:targetActivity="org.chromium.chrome.browser.webapps.WebappActivity"/>
+
+        <activity
+            android:theme="@2132084493"
+            android:label="@2132022844"
+            android:name="org.chromium.chrome.browser.webapps.SameTaskWebApkActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="false"
+            android:persistableMode="1"
+            android:resizeableActivity="true"
+            android:supportsPictureInPicture="true">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.dummy.action"/>
+                <category android:name="com.google.intent.category.DAYDREAM"/>
+                <category android:name="com.google.intent.category.CARDBOARD"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.samsung.android.support.REMOTE_ACTION"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="com.samsung.android.support.REMOTE_ACTION"
+                android:resource="@2132279367"/>
+        </activity>
+
+        <activity
+            android:theme="@2132084474"
+            android:name="org.chromium.chrome.browser.webapps.ActivateWebApkActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.webapps.ActivateWebApkActivity.ACTIVATE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:theme="@2132084478"
+            android:label="Chrome.CafExpandedControllerActivity"
+            android:name="org.chromium.components.media_router.caf.remoting.CafExpandedControllerActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|orientation|screenSize|smallestScreenSize"
+            android:noHistory="true"
+            android:hardwareAccelerated="true"/>
+
+        <activity
+            android:theme="@2132084476"
+            android:name="org.chromium.chrome.browser.share.send_tab_to_self.SendTabToSelfShareTargetActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|orientation|screenSize|smallestScreenSize"
+            android:noHistory="true"/>
+
+        <activity
+            android:theme="@2132084476"
+            android:name="org.chromium.chrome.browser.BrowserRestartActivity"
+            android:exported="false"
+            android:process=":browser_restart_process"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"/>
+
+        <activity
+            android:theme="@2132084476"
+            android:name="org.chromium.chrome.browser.init.LaunchFailedActivity"
+            android:exported="false"
+            android:process=":launch_failed"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.browserservices.InstalledWebappBroadcastReceiver"
+            android:exported="true">
+            <intent-filter>
+                <data android:scheme="package"/>
+                <action android:name="android.intent.action.PACKAGE_FULLY_REMOVED"/>
+                <action android:name="android.intent.action.PACKAGE_DATA_CLEARED"/>
+                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
+            </intent-filter>
+        </receiver>
+
+        <activity
+            android:theme="@2132084483"
+            android:name="org.chromium.chrome.browser.browserservices.ClearDataDialogActivity"
+            android:exported="false"/>
+
+        <activity
+            android:theme="@2132084481"
+            android:name="org.chromium.chrome.browser.browserservices.ManageTrustedWebActivityDataActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.support.customtabs.action.ACTION_MANAGE_TRUSTED_WEB_ACTIVITY_DATA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.support.customtabs.action.ACTION_MANAGE_TRUSTED_WEB_ACTIVITY_DATA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="https"/>
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.browserservices.ui.trustedwebactivity.DisclosureAcceptanceBroadcastReceiver"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.webapps.WebApkInstallBroadcastReceiver"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.photo_picker.DecoderService"
+            android:exported="false"
+            android:process=":decoder_service"
+            android:description="@2132019143"
+            android:isolatedProcess="true"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.actor.ActorForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="0x1"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.download.DownloadForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="0x1"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.download.DownloadBroadcastManager"
+            android:exported="false"/>
+
+        <receiver
+            android:label="@2132021516"
+            android:name="org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@2132279366"/>
+        </receiver>
+
+        <receiver
+            android:label="@2132019215"
+            android:name="org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@2132279365"/>
+        </receiver>
+
+        <receiver
+            android:label="@2132018659"
+            android:name="com.google.android.apps.chrome.appwidget.bookmarks.BookmarkThumbnailWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+                <action android:name=".BOOKMARK_APPWIDGET_UPDATE"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@2132279310"/>
+        </receiver>
+
+        <service
+            android:name="org.chromium.chrome.browser.bookmarkswidget.BookmarkWidgetService"
+            android:permission="android.permission.BIND_REMOTEVIEWS"
+            android:exported="false"/>
+
+        <activity
+            android:theme="@2132084474"
+            android:name="org.chromium.chrome.browser.bookmarkswidget.BookmarkWidgetProxy"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:noHistory="true"/>
+
+        <receiver
+            android:label="@2132021914"
+            android:name="org.chromium.chrome.browser.searchwidget.SearchWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@2132279372"/>
+        </receiver>
+
+        <activity
+            android:theme="@2132084487"
+            android:label="Search"
+            android:name="org.chromium.chrome.browser.searchwidget.SearchActivity"
+            android:exported="true"
+            android:taskAffinity=""
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|uiMode|orientation|screenSize|smallestScreenSize"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="false">
+            <intent-filter>
+                <action android:name="android.intent.action.WEB_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name="org.chromium.chrome.browser.services.gcm.ChromeGcmListenerService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+
+        <service
+            android:name="org.chromium.chrome.browser.services.gcm.GCMBackgroundService"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.services.gcm.InvalidationGcmUpstreamSender"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.notifications.NotificationService"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.notifications.NotificationService$Receiver"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.notifications.NotificationServiceImpl$Receiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.notifications.ALWAYS_ALLOW"/>
+                <action android:name="org.chromium.chrome.browser.notifications.CLICK_NOTIFICATION"/>
+                <action android:name="org.chromium.chrome.browser.notifications.CLOSE_NOTIFICATION"/>
+                <action android:name="org.chromium.chrome.browser.notifications.COMMIT_UNSUBSCRIBE"/>
+                <action android:name="org.chromium.chrome.browser.notifications.PRE_UNSUBSCRIBE"/>
+                <action android:name="org.chromium.chrome.browser.notifications.SHOW_ORIGINAL_NOTIFICATION"/>
+                <action android:name="org.chromium.chrome.browser.notifications.UNDO_UNSUBSCRIBE"/>
+                <action android:name="org.chromium.chrome.browser.notifications.REPORT_AS_SAFE"/>
+                <action android:name="org.chromium.chrome.browser.notifications.REPORT_WARNED_NOTIFICATION_AS_SPAM"/>
+                <action android:name="org.chromium.chrome.browser.notifications.REPORT_UNWARNED_NOTIFICATION_AS_SPAM"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.notifications.permissions.NotificationPermissionChangeReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.app.action.APP_BLOCK_STATE_CHANGED"/>
+                <action android:name="android.app.action.NOTIFICATION_CHANNEL_BLOCK_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name="org.chromium.chrome.browser.notifications.NotificationJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.customtabs.CustomTabsConnectionService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.support.customtabs.action.CustomTabsService"/>
+                <category android:name="androidx.browser.auth.category.AuthTab"/>
+                <category android:name="androidx.browser.customtabs.category.ColorSchemeCustomization"/>
+                <category android:name="androidx.browser.customtabs.category.EphemeralBrowsing"/>
+                <category android:name="androidx.browser.customtabs.category.NavBarColorCustomization"/>
+                <category android:name="androidx.browser.customtabs.category.SetNetwork"/>
+                <category android:name="androidx.browser.trusted.category.ImmersiveMode"/>
+                <category android:name="androidx.browser.trusted.category.LaunchSiteSettings"/>
+                <category android:name="androidx.browser.trusted.category.LaunchWebApkSiteSettings"/>
+                <category android:name="androidx.browser.trusted.category.TrustedWebActivities"/>
+                <category android:name="androidx.browser.trusted.category.TrustedWebActivitySplashScreensV1"/>
+                <category android:name="androidx.browser.trusted.category.WebShareTargetV2"/>
+            </intent-filter>
+        </service>
+        <service android:name="androidx.browser.customtabs.PostMessageService"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.crash.ChromeMinidumpUploadJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.crash.MinidumpUploadService"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.incognito.IncognitoNotificationService"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.components.payments.PaymentDetailsUpdateService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="org.chromium.intent.action.UPDATE_PAYMENT_DETAILS"/>
+            </intent-filter>
+        </service>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.data_sharing.DataSharingNotificationManager$Receiver"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.announcement.AnnouncementNotificationManager$Receiver"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.notifications.NotificationIntentInterceptorService"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.notifications.NotificationIntentInterceptor$Receiver"
+            android:exported="false"/>
+
+        <activity
+            android:theme="@2132084476"
+            android:name="org.chromium.chrome.browser.notifications.NotificationIntentInterceptor$TrampolineActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:autoRemoveFromRecents="true"/>
+
+        <activity
+            android:theme="@2132084474"
+            android:name="org.chromium.chrome.browser.price_tracking.PriceDropNotificationManagerImpl$TrampolineActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:autoRemoveFromRecents="true"/>
+
+        <activity
+            android:theme="@2132084474"
+            android:name="org.chromium.chrome.browser.price_tracking.PriceDropNotificationManagerImpl$DismissNotificationChromeActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:autoRemoveFromRecents="true"/>
+
+        <activity
+            android:theme="@2132084478"
+            android:name="org.chromium.chrome.browser.task_manager.ui.TaskManagerActivity"
+            android:exported="false"
+            android:launchMode="singleInstance">
+
+            <layout
+                android:defaultWidth="720.0dip"
+                android:defaultHeight="524.0dip"/>
+        </activity>
+
+        <activity
+            android:theme="@2132084478"
+            android:name="org.chromium.chrome.browser.devtools.DevToolsActivity"
+            android:exported="false"
+            android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="adjustResize"
+            android:hardwareAccelerated="false">
+            <intent-filter>
+                <action android:name="com.samsung.android.support.REMOTE_ACTION"/>
+            </intent-filter>
+
+            <meta-data
+                android:name="com.samsung.android.support.REMOTE_ACTION"
+                android:resource="@2132279367"/>
+        </activity>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.notifications.scheduler.DisplayAgent$Receiver"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.app.send_tab_to_self.SendTabToSelfNotificationReceiver"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.customtabs.CustomTabsShareBroadcastReceiver"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.sharing.sms_fetcher.SmsFetcherMessageHandler$NotificationReceiver"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.offlinepages.AutoFetchNotifier$CompleteNotificationReceiver"
+            android:exported="false"/>
+
+        <receiver
+            android:name="org.chromium.chrome.browser.offlinepages.AutoFetchNotifier$InProgressCancelReceiver"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.media.MediaCaptureNotificationService"
+            android:exported="false"
+            android:foregroundServiceType="0xe2"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.GracefulShutdownService"
+            android:exported="false"
+            android:foregroundServiceType="0x801"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.media.ui.ChromeMediaNotificationControllerServices$PlaybackListenerService"
+            android:exported="false"
+            android:foregroundServiceType="0x2">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON"/>
+            </intent-filter>
+        </service>
+
+        <service
+            android:name="org.chromium.chrome.browser.media.ui.ChromeMediaNotificationControllerServices$PresentationListenerService"
+            android:exported="false"
+            android:foregroundServiceType="0x2">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON"/>
+            </intent-filter>
+        </service>
+
+        <service
+            android:name="org.chromium.chrome.browser.media.ui.ChromeMediaNotificationControllerServices$CastListenerService"
+            android:exported="false"
+            android:foregroundServiceType="0x2">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON"/>
+            </intent-filter>
+        </service>
+
+        <service
+            android:name="org.chromium.chrome.browser.tracing.TracingNotificationService"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.app.bluetooth.BluetoothNotificationService"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.app.serial.SerialNotificationService"
+            android:exported="false"/>
+
+        <service
+            android:name="org.chromium.chrome.browser.app.usb.UsbNotificationService"
+            android:exported="false"/>
+
+        <meta-data
+            android:name="org.chromium.content.browser.SMART_CLIP_PROVIDER"
+            android:value="org.chromium.content_public.browser.SmartClipProvider"/>
+
+        <property
+            android:name="android.adservices.AD_SERVICES_CONFIG"
+            android:resource="@2132279299"/>
+
+        <activity
+            android:theme="@16973834"
+            android:label="WebXR"
+            android:name="org.chromium.components.webxr.XrHostActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="4"
+            android:screenOrientation="landscape"
+            android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|density"
+            android:windowSoftInputMode="adjustResize"
+            android:noHistory="true"
+            android:hardwareAccelerated="false"
+            android:resizeableActivity="false">
+
+            <property
+                android:name="android.window.PROPERTY_XR_ACTIVITY_START_MODE"
+                android:value="XR_ACTIVITY_START_MODE_HOME_SPACE"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="org.khronos.openxr.intent.category.IMMERSIVE_HMD"/>
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name="org.chromium.chrome.browser.usage_stats.UsageStatsBrowserServiceProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.usage_stats.service.BROWSER"/>
+            </intent-filter>
+        </service>
+
+        <activity
+            android:theme="@2132084482"
+            android:label="@2132022791"
+            android:name="org.chromium.chrome.browser.usage_stats.UsageStatsConsentActivity"
+            android:exported="true"
+            android:configChanges="mcc|mnc|keyboard|keyboardHidden|screenLayout|orientation|screenSize|smallestScreenSize"
+            android:windowSoftInputMode="stateUnchanged|stateHidden|stateAlwaysHidden">
+            <intent-filter>
+                <action android:name="org.chromium.chrome.browser.usage_stats.action.AUTHORIZE"/>
+                <action android:name="org.chromium.chrome.browser.usage_stats.action.UNAUTHORIZE"/>
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="firebase_analytics_collection_enabled"
+            android:value="false"/>
+
+        <receiver
+            android:name="com.no.real.class.needed.receiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.android.gms.wallet.ENABLE_WALLET_OPTIMIZATION"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="com.google.android.apps.chrome.search_engines.SearchEngineChoiceNotificationReceiver"
+            android:permission="com.android.chrome.permission.SHOW_COMPLIANCE_SCREEN"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.finsky.compliance.flow.search.engine.installed"/>
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="com.google.android.apps.chrome.rlz.RevenueStatsConfigurationUpdateReceiver"
+            android:permission="com.google.android.providers.settings.permission.WRITE_GSETTINGS"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.partnersetup.action.CONFIGURATION_UPDATE"/>
+            </intent-filter>
+        </receiver>
+
+        <meta-data
+            android:name="com.google.android.partnersetup.RLZ_ACCESS_POINT"
+            android:value="@2132021712"/>
+
+        <meta-data
+            android:name="org.chromium.content.browser.REMOTE_PLAYBACK_APP_ID"
+            android:value="37F83649"/>
+
+        <meta-data
+            android:name="com.google.android.gms.wallet.api.enabled"
+            android:value="true"/>
+
+        <receiver
+            android:name="com.google.android.apps.chrome.webapps.WebApkInstallStatusReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.finsky.installapi.ACTION_INSTALL_STATUS"/>
+            </intent-filter>
+        </receiver>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml"
+            android:resource="@2132279361"/>
+
+        <service
+            android:name="org.chromium.components.payments.GooglePayDataCallbacksService"
+            android:permission="com.google.android.gms.permission.BIND_PAYMENTS_CALLBACK_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.gms.wallet.callback.PAYMENT_DATA_CALLBACKS"/>
+            </intent-filter>
+        </service>
+
+        <service
+            android:name="com.google.android.apps.chrome.browser.media.ChromeAppContentProjectionService"
+            android:permission="android.permission.MANAGE_MEDIA_PROJECTION"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.media.projection.AppContentProjectionService"/>
+            </intent-filter>
+        </service>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.auth_account_client"
+            android:resource="@2132279312"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.droidguardclient"
+            android:resource="@2132279314"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.gms.gmscompliance_client"
+            android:resource="@2132279315"/>
+
+        <uses-library
+            android:name="android.car"
+            android:required="false"/>
+
+        <activity
+            android:theme="@16973840"
+            android:name="androidx.core.pip.contentpip.ContentPipInternalActivity"
+            android:exported="false"
+            android:taskAffinity="androidx.core.pip.contentpip.isolated"
+            android:excludeFromRecents="true"
+            android:launchMode="standard"
+            android:configChanges="screenLayout|orientation|screenSize|smallestScreenSize"
+            android:supportsPictureInPicture="true"/>
+
+        <uses-library
+            android:name="android.ext.adservices"
+            android:required="false"/>
+
+        <activity
+            android:theme="@16974394"
+            android:name="com.google.ar.core.InstallActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="keyboardHidden|orientation|screenSize"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.social.connections"
+            android:resource="@2132279320"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.consentverifier"
+            android:resource="@2132279316"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.social.peoplekit"
+            android:resource="@2132279321"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.social.populous"
+            android:resource="@2132279322"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.performance.primes"
+            android:resource="@2132279317"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.sharing.sharekit"
+            android:resource="@2132279319"/>
+
+        <meta-data
+            android:name="com.google.android.gms.phenotype.registration.xml:com.google.android.libraries.surveys"
+            android:resource="@2132279323"/>
+
+        <service
+            android:name="com.google.android.libraries.directboot.DirectBootHelperService"
+            android:enabled="false"
+            android:exported="false"
+            android:process=""
+            android:directBootAware="false"/>
+
+        <activity
+            android:theme="@2132084797"
+            android:name="com.google.android.libraries.sharing.sharekit.activity.dagger.ShareKitDaggerActivity"
+            android:exported="false"
+            android:screenOrientation="behind"/>
+
+        <activity
+            android:theme="@2132083837"
+            android:name="com.google.android.libraries.surveys.internal.view.SurveyActivity"
+            android:exported="false"
+            android:process="@2132022393"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="keyboardHidden|screenLayout|orientation|screenSize"
+            android:windowSoftInputMode="adjustResize">
+
+            <meta-data
+                android:name="distractionOptimized"
+                android:value="true"/>
+        </activity>
+
+        <service
+            android:name="com.google.apps.tiktok.concurrent.AndroidFuturesService"
+            android:exported="false"/>
+
+        <service
+            android:name="com.google.apps.tiktok.concurrent.InternalForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="0x800"/>
+
+        <activity
+            android:theme="@16973909"
+            android:name="androidx.media3.session.BluetoothValidationActivity"
+            android:permission="android.permission.BLUETOOTH_PRIVILEGED"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <data android:scheme="content"/>
+                <data android:host="media"/>
+                <data android:pathPrefix="/internal/audio/media/"/>
+                <data android:mimeType="audio/*"/>
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name="androidx.pdf.service.PdfDocumentServiceImpl"
+            android:exported="false"
+            android:isolatedProcess="true"/>
+    </application>
+    <ns48f74f12:module ns48f74f12:onDemand="false">
+        <ns48f74f12:fusing ns48f74f12:include="true"/>
+    </ns48f74f12:module>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <ns48f74f12:module ns48f74f12:title="@2132019199">
+        <ns48f74f12:delivery>
+            <ns48f74f12:on-demand/>
+            <ns48f74f12:install-time>
+                <ns48f74f12:conditions>
+                    <ns48f74f12:device-feature ns48f74f12:name="com.google.desktop.gms"/>
+                </ns48f74f12:conditions>
+            </ns48f74f12:install-time>
+        </ns48f74f12:delivery>
+        <ns48f74f12:fusing ns48f74f12:include="true"/>
+    </ns48f74f12:module>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+
+    <ns48f74f12:module
+        ns48f74f12:onDemand="true"
+        ns48f74f12:title="@2132022364">
+        <ns48f74f12:fusing ns48f74f12:include="true"/>
+    </ns48f74f12:module>
+</manifest>
